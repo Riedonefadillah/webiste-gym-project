@@ -1,0 +1,6 @@
+{
+  "name": "FITZONE - Gym Management System",
+  "description": "Sistem informasi manajemen pusat kebugaran FITZONE berbasis web dengan landing page modern dan dashboard multi-role (Admin, Member, Trainer).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
